@@ -1,0 +1,13 @@
+{
+  "name": "creon-skill",
+  "version": "1.0.0",
+  "description": "OpenClaw skill — live labor market intelligence via CREON",
+  "keywords": ["openclaw", "skill", "labor-market", "ai-exposure", "bls", "creon"],
+  "author": "Callixen",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Callixen/creon-skill.git"
+  },
+  "homepage": "https://creon.live"
+}
